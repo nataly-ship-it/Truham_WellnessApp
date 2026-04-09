@@ -1,0 +1,163 @@
+<resources>
+
+    <string name="app_name">Truham_WellnessApp</string>
+
+    <string name="healthy_text">
+        Healthy Recipes\n\n
+
+1. Fruit Salad\n
+A mix of fresh fruits like bananas, apples and oranges.\n\n
+
+2. Grilled Chicken\n
+Low fat grilled chicken served with vegetables.\n\n
+
+3. Vegetable Stir Fry\n
+Carrots, broccoli and peppers cooked lightly.\n\n
+
+4. Oatmeal Breakfast\n
+Oats with milk and fruits.\n\n
+
+5. Avocado Toast\n
+Whole grain bread topped with avocado.\n\n
+
+6. Boiled Eggs\n
+Rich in proteins and easy to prepare.\n\n
+
+7. Smoothie Bowl\n
+Blended fruits with yoghurt and nuts.\n\n
+
+8. Brown Rice and Beans\n
+Healthy and full of fibre.\n\n
+
+9. Baked Fish\n
+Fish baked with lemon and spices.\n\n
+
+10. Greek Yoghurt with Honey\n
+Good for digestion and very nutritious.\n\n
+</string>
+
+    <string name="nutrition_text">
+        A. Balance and Variety: Consume a wide range of foods across and within food groups to ensure adequate nutrient intake.\n\n
+
+B. Nutrient Density: Prioritize foods packed with vitamins, minerals, fiber, and other nutrients over "empty calories".\n\n
+
+C. Moderation: Limit intake of salt, added sugars, and unhealthy fats (saturated/trans fats).\n\n
+
+D. Adequate Hydration: Aim for 6–8 glasses of fluid daily, primarily water.\n\n
+
+Key Nutritional Advice\n\n\n
+
+1. Eat the Rainbow: Consume at least 400g of a variety of fruits and vegetables daily.\n\n\n
+
+2. Prioritize Fiber-Rich Carbs: Choose whole grains (oats, brown rice, wholemeal bread) over refined grains.\n\n\n
+
+3. Lean Protein Intake: Include a variety of protein sources such as lentils, beans, fish, eggs, and lean meats.\n\n\n
+
+4. Aim for at least two portions of fish per week, including one oily fish.\n\n\n
+
+5. Healthy Fats: Replace saturated fats (butter, lard, ghee) with unsaturated vegetable oils (olive, rapeseed, sunflower).\n\n\n
+
+6. Limit Processed Foods: Reduce consumption of highly processed items high in sodium, sugar, and fat.\n\n\n
+
+7. Limit Free Sugars: Keep added sugars &lt;10% of total daily energy intake, ideally under 5%.\n\n
+</string>
+
+    <string name="meditation_text">
+        It often involves sitting quietly, paying attention to your breathing and letting thoughts come and go without reacting to them.\n\n
+
+Regular meditation can help reduce stress, improve concentration and promote emotional calmness.\n\n
+
+It is widely recommended for mental well-being and is connected to practices like mindfulness, which focuses on being fully present in the moment.\n\n
+
+You don’t need special equipment—just a quiet space and a few minutes each day to start.\n\n
+</string>
+
+    <string name="hydration_text">
+        This reminds you to drink water regularly to stay healthy.\n\n
+
+YOU CAN:\n
+
+1. Snooze reminder if you are busy and drink water later.\n\n
+
+2. Adjust intake based on weather or activity (e.g., hot days or workouts).\n\n
+
+3. View daily/weekly stats to track your consistency.\n\n
+
+4. Sync with other health features for a complete wellness routine.\n\n
+</string>
+
+    <string name="exercise_text">
+        Flexibility and Mobility\n\n
+
+Examples: Yoga, stretching, tai chi.\n
+Benefits:\n
+Improved range of motion and reduced stiffness.\n
+Prevents injury and aids recovery.\n
+Reduces muscle tension and back pain.\n\n
+
+Balance and Coordination\n\n
+
+Examples: Tai Chi, yoga, single-leg exercises.\n
+Benefits:\n
+Improves stability and prevents falls.\n
+Enhances body awareness and coordination.\n\n
+
+Mind-Body Integration\n\n
+
+Examples: Yoga, Pilates, breathing exercises, meditation.\n
+Benefits:\n
+Reduces stress and promotes relaxation.\n
+Improves sleep quality.\n\n
+</string>
+
+    <string name="daily_text">
+        A. Daily Duties\n\n
+
+Focus on how you will feel after the workout.\n\n
+Just put on your workout clothes. The rest will follow.\n\n
+Ready to outrun the zombies? Get your gear on!\n\n
+
+B. Encouragement and Mindset\n
+
+You don’t have to be extreme, just consistent.\n\n
+Be kind to yourself—rest is part of training.\n\n
+Your body is capable of amazing things. Believe it.\n\n
+Progress, not perfection.\n\n
+You are building a better version of yourself today.\n\n
+</string>
+
+    <string name="weekly_text">
+        Types of Weekly Fitness Goals\n\n
+
+1. Frequency Goals: Working out a set number of days per week.\n
+2. Volume Goals: Total distance or time per week.\n
+3. Performance Goals: Achieving targets like running faster or lifting heavier.\n
+4. Consistency Goals: Maintaining streaks and regular activity.\n\n
+
+Tips for Setting Effective Goals\n\n
+
+a. Be realistic to avoid burnout.\n
+b. Use data from previous weeks.\n
+c. Use social features for motivation.\n
+d. Pause and adjust when necessary.\n
+</string>
+
+    <string name="progress_text">
+        Key Steps to Check Your Progress\n\n
+
+1. View dashboard summary for real-time data.\n\n
+2. Sync wearables to track activity.\n\n
+3. Log and review workouts regularly.\n\n
+4. Analyze trends over time.\n\n
+5. Track body metrics periodically.\n\n
+6. Use progress photos for comparison.\n\n
+7. Review daily and weekly goals.\n\n
+
+Tracking Tips\n\n
+
+1. Be consistent with logging.\n
+2. Monitor exercise intensity.\n
+3. Focus on long-term trends.\n
+</string>
+
+</resources>
